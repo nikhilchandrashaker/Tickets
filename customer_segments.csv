@@ -1,0 +1,4 @@
+segment,customers,revenue,revenue_share_pct
+Frequent (5+ games),546,2118055.0,58.0
+Repeat (2-4 games),1747,1162584.0,31.9
+Single game,1608,368695.0,10.1

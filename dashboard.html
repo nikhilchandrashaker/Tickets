@@ -1,0 +1,124 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Ticketing Dashboard (Synthetic Data)</title>
+<meta name="claude:search" content="A ticket sales dashboard for a simulated football season using synthetic data. It shows revenue, sell-through by game, buyer segments and pricing opportunities.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light;--bg:#f4f6f9;--c:#fff;--t:#14213d;--a:#1d5fbf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f141c;--c:#19212d;--t:#e8edf5;--a:#6ea8ff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f141c;--c:#19212d;--t:#e8edf5;--a:#6ea8ff}
+body{margin:0;padding:1rem;background:var(--bg);color:var(--t);font-family:system-ui,sans-serif}main{max-width:52rem;margin:auto}
+section,.k div{background:var(--c);border-radius:8px;padding:1rem;margin-bottom:1rem}.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem}.k b{display:block;font-size:1.5rem}
+.r{display:flex;align-items:center;gap:.5rem;margin:.3rem 0;font-size:.85rem}.r span{width:9rem}.r i{height:.9rem;background:var(--a)}
+.w{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.85rem}td,th{padding:.3rem;text-align:left}</style></head><body><main>
+<h1>Ticketing Dashboard</h1><p>Synthetic data for a portfolio project. Not Colts or NFL data.</p>
+<div class="k"><div>Tickets sold<b>42,855</b></div><div>Revenue<b>$3.65M</b></div><div>Avg ticket price<b>$85.16</b></div><div>Email completeness<b>87.6%</b></div></div>
+<section><h2>Sell-through by game</h2><div class="r"><span>Opponent H</span><i style="width:45.0%"></i><b>97.4%</b></div><div class="r"><span>Opponent E</span><i style="width:43.4%"></i><b>94.0%</b></div><div class="r"><span>Opponent A</span><i style="width:42.9%"></i><b>92.8%</b></div><div class="r"><span>Opponent D</span><i style="width:41.2%"></i><b>89.1%</b></div><div class="r"><span>Opponent B</span><i style="width:40.3%"></i><b>87.3%</b></div><div class="r"><span>Opponent G</span><i style="width:38.7%"></i><b>83.7%</b></div><div class="r"><span>Opponent C</span><i style="width:35.8%"></i><b>77.5%</b></div><div class="r"><span>Opponent I</span><i style="width:34.1%"></i><b>73.8%</b></div><div class="r"><span>Opponent F</span><i style="width:32.2%"></i><b>69.6%</b></div></section>
+<section><h2>Revenue share by buyer segment</h2><div class="r"><span>Frequent (5+ games)</span><i style="width:45.0%"></i><b>58.0%</b></div><div class="r"><span>Repeat (2-4 games)</span><i style="width:24.8%"></i><b>31.9%</b></div><div class="r"><span>Single game</span><i style="width:7.8%"></i><b>10.1%</b></div></section>
+<section><h2>Highest sell-through: price test candidates</h2><div class="w"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>opponent</th>
+      <th>section_name</th>
+      <th>price</th>
+      <th>sell_through_pct</th>
+      <th>recommendation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Opponent H</td>
+      <td>Upper</td>
+      <td>61.73</td>
+      <td>99.0</td>
+      <td>Test higher price</td>
+    </tr>
+    <tr>
+      <td>Opponent H</td>
+      <td>Sideline</td>
+      <td>157.13</td>
+      <td>98.6</td>
+      <td>Test higher price</td>
+    </tr>
+    <tr>
+      <td>Opponent A</td>
+      <td>Corner</td>
+      <td>87.56</td>
+      <td>97.9</td>
+      <td>Test higher price</td>
+    </tr>
+    <tr>
+      <td>Opponent E</td>
+      <td>Upper</td>
+      <td>55.00</td>
+      <td>97.5</td>
+      <td>Test higher price</td>
+    </tr>
+    <tr>
+      <td>Opponent H</td>
+      <td>Club</td>
+      <td>291.82</td>
+      <td>95.8</td>
+      <td>Test higher price</td>
+    </tr>
+    <tr>
+      <td>Opponent D</td>
+      <td>Sideline</td>
+      <td>129.63</td>
+      <td>95.1</td>
+      <td>Test higher price</td>
+    </tr>
+  </tbody>
+</table></div></section>
+<section><h2>Lowest sell-through: offer candidates</h2><div class="w"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>opponent</th>
+      <th>section_name</th>
+      <th>price</th>
+      <th>sell_through_pct</th>
+      <th>recommendation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Opponent F</td>
+      <td>Corner</td>
+      <td>55.21</td>
+      <td>71.8</td>
+      <td>Hold</td>
+    </tr>
+    <tr>
+      <td>Opponent F</td>
+      <td>Club</td>
+      <td>168.87</td>
+      <td>71.5</td>
+      <td>Hold</td>
+    </tr>
+    <tr>
+      <td>Opponent I</td>
+      <td>Sideline</td>
+      <td>100.18</td>
+      <td>70.8</td>
+      <td>Hold</td>
+    </tr>
+    <tr>
+      <td>Opponent F</td>
+      <td>Upper</td>
+      <td>35.72</td>
+      <td>70.1</td>
+      <td>Hold</td>
+    </tr>
+    <tr>
+      <td>Opponent I</td>
+      <td>Club</td>
+      <td>186.04</td>
+      <td>66.3</td>
+      <td>Target an offer</td>
+    </tr>
+    <tr>
+      <td>Opponent F</td>
+      <td>Sideline</td>
+      <td>90.93</td>
+      <td>65.2</td>
+      <td>Target an offer</td>
+    </tr>
+  </tbody>
+</table></div></section></main></body></html>

@@ -1,0 +1,37 @@
+opponent,section_name,price,sell_through_pct,recommendation
+Opponent H,Upper,61.73,99.0,Test higher price
+Opponent H,Sideline,157.13,98.6,Test higher price
+Opponent A,Corner,87.56,97.9,Test higher price
+Opponent E,Upper,55.0,97.5,Test higher price
+Opponent H,Club,291.82,95.8,Test higher price
+Opponent D,Sideline,129.63,95.1,Test higher price
+Opponent H,Corner,95.4,94.7,Hold
+Opponent A,Club,267.84,94.5,Hold
+Opponent D,Corner,78.71,93.8,Hold
+Opponent E,Sideline,140.0,93.4,Hold
+Opponent A,Sideline,144.22,92.4,Hold
+Opponent E,Corner,85.0,91.8,Hold
+Opponent B,Upper,45.4,91.5,Hold
+Opponent A,Upper,56.66,89.2,Hold
+Opponent G,Upper,46.96,85.5,Hold
+Opponent B,Sideline,115.57,84.8,Hold
+Opponent G,Corner,72.57,84.8,Hold
+Opponent E,Club,260.0,84.3,Hold
+Opponent B,Corner,70.17,83.9,Hold
+Opponent D,Upper,50.93,83.8,Hold
+Opponent D,Club,240.75,83.8,Hold
+Opponent B,Club,214.63,83.5,Hold
+Opponent G,Club,221.99,81.8,Hold
+Opponent C,Corner,63.12,80.4,Hold
+Opponent G,Sideline,119.53,79.3,Hold
+Opponent C,Upper,40.84,77.1,Hold
+Opponent C,Sideline,103.96,76.2,Hold
+Opponent I,Upper,39.35,76.0,Hold
+Opponent I,Corner,60.82,74.7,Hold
+Opponent C,Club,193.06,72.3,Hold
+Opponent F,Corner,55.21,71.8,Hold
+Opponent F,Club,168.87,71.5,Hold
+Opponent I,Sideline,100.18,70.8,Hold
+Opponent F,Upper,35.72,70.1,Hold
+Opponent I,Club,186.04,66.3,Target an offer
+Opponent F,Sideline,90.93,65.2,Target an offer

@@ -1,0 +1,7 @@
+Tickets Sold = SUM ( sales[quantity] )
+Revenue = SUMX ( sales, sales[quantity] * sales[unit_price] )
+Avg Ticket Price = DIVIDE ( [Revenue], [Tickets Sold] )
+Sell Through % =
+DIVIDE ( [Tickets Sold], SUM ( sections[capacity] ) * DISTINCTCOUNT ( sales[game_id] ) )
+Buyers = DISTINCTCOUNT ( sales[customer_id] )
+Email Completeness % = DIVIDE ( COUNT ( customers[email] ), COUNTROWS ( customers ) )
